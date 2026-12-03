@@ -131,14 +131,14 @@ d. Click **Open** and click **Accept** if PuTTY shows a host key alert. The prom
 a. In the web VM window, run:
 
 ```bash
-sudo hostname web-vm
+sudo hostname lastname-web-vm
 bash
 ```
 
 b. In the DB VM window, run:
 
 ```bash
-sudo hostname db-vm
+sudo hostname lastname-db-vm
 bash
 ```
 
