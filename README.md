@@ -132,12 +132,14 @@ a. In the web VM window, run:
 
 ```bash
 sudo hostname web-vm
+bash
 ```
 
 b. In the DB VM window, run:
 
 ```bash
 sudo hostname db-vm
+bash
 ```
 
 Run `hostname` to check the result. Your prompt shows the new name the next time you connect. The name lasts until the VM reboots, and `sudo` may print an unable to resolve host warning, which is harmless.
